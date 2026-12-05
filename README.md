@@ -1,6 +1,5 @@
 # EEG-VLM
 
-Official implementation of **“Recasting Visual Language Models as EEG Foundation Models for Clinical Neurodiagnostics.”**
 
 This release contains the EEG-VLM code used for:
 
@@ -148,11 +147,7 @@ diagnostic metrics beyond the three measures reported for each task.
 
 ## Citation
 
-If this implementation is useful in your work, please cite:
 
-> Recasting Visual Language Models as EEG Foundation Models for Clinical Neurodiagnostics.
-
-The complete bibliographic record can be added after publication.
 
 ## License
 
